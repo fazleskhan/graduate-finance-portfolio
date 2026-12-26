@@ -20,8 +20,8 @@ The Question 5 model recommends covering **100% of forecast euro needs with 64.7
 
 | Artifact | What it contains |
 | --- | --- |
-| [Group 4 final report](Group%204%20Project.docx) | Written case analysis, scenario comparisons, and the recommended hedge policy. |
-| [Group 4 final workbook](Group%204%20Hedging%20at%20AIFS%20plus%20questions%203%20and%205%20worksheets.xlsx) | Enrollment scenarios, Questions 3 and 5, fixed hedge mix comparisons, a dynamic FX impact surface, and worst-case loss analysis. |
+| [Read the final report in Word for the web](https://1drv.ms/w/c/836f28532732a896/IQA3p7mbV81kTrUPUtxOE8ZBAUtB4lDfIT4yAsQRwP1Hvtg?e=Jvm3Pn) | Written case analysis, scenario comparisons, and the recommended hedge policy. |
+| [Open the final workbook in Excel for the web](https://1drv.ms/x/c/836f28532732a896/IQA1C4bP_i7lQrXBqHK6c461AQq_REuxnnq-A_2YgQg2XYA?e=Klu0Uf) | Enrollment scenarios, Questions 3 and 5, fixed hedge mix comparisons, a dynamic FX impact surface, and worst-case loss analysis. |
 
 In the workbook, **Question 5** summarizes the recommendation, **Dynamic Surface** holds the scenario inputs, and **Worst-case loss** shows how the hedge mix was selected.
 
