@@ -20,11 +20,12 @@ This project used a simulated portfolio to test how options and futures change t
 
 | Artifact | What it contains |
 | --- | --- |
-| [FINA.6750 Portfolio Report.xlsx](FINA.6750%20Portfolio%20Report.xlsx) | Main report with portfolio P&L and performance, strategy comparisons, payoff charts, instrument prices, and the StockTrak fill register. Start with **Portfolio Performance** for the overall view. |
-| [FINA.6750 Portfolio Daily Prices.xlsx](FINA.6750%20Portfolio%20Daily%20Prices.xlsx) | Standalone price workbook with an instrument index, daily closes, editable scatter plots, source notes, and simulated fills. |
+| [FINA.6750 Portfolio Report.xlsx](https://1drv.ms/x/c/836f28532732a896/IQCN6khNmxyRS6dq6RA11vK2AWRZrBS2zLwmt-NjV03BnDk?e=j4phkb) | Main report with portfolio P&L and performance, strategy comparisons, payoff charts, instrument prices, and the StockTrak fill register. Start with **Portfolio Performance** for the overall view. |
+| [FINA.6750 Portfolio Daily Prices.xlsx](https://1drv.ms/x/c/836f28532732a896/IQBF6Q8Ty3NkQrhbLLP1PdnzAUAF1LHnW-mvO0cN0T--R8A?e=huIb3J) | Standalone price workbook with an instrument index, daily closes, editable scatter plots, source notes, and simulated fills. |
 
 ## How to read the results
 
 The proposal records intended trades. The final report uses the simulated fills, which can differ from the proposal. For example, the proposal analyzed a DIA $500 put, while the report records a DIA $492 put.
 
 The strategy tabs distinguish results based on exit fills from valuations of open positions. Expiration payoff charts show hypothetical outcomes based on the recorded entry premiums. The price workbooks keep unavailable quotes blank and document coverage gaps. This was a classroom simulation.
+
