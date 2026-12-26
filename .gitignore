@@ -1,0 +1,18 @@
+# Private working files and original materials
+/private/
+/data/raw/
+/course-materials/
+/drafts/
+
+# Excel and Office temporary files
+~$*
+*.tmp
+
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
