@@ -26,6 +26,6 @@ Both companies fell into the model's **provisional Sell** category under the bas
 | --- | --- |
 | [Financial Analysis Report](CAT_vs_DE_Financial_Analysis_Report.pdf) | Forecast and valuation findings, countercase, sensitivities, methodology, and quality-control documentation. |
 | [Assignment #2 workbook](CAT_vs_DE_Assignment_2.xlsx) | Historical inputs, company forecasts, DCF models, sensitivity matrices, and verification worksheets. Start with **Forecast Summary**, then open **CAT DCF** and **DE DCF**. |
-| [Presentation slides](CAT_vs_DE_Presentation.pptx) | Twelve-slide overview of the forecast, valuation, and model limitations. |
+| [Presentation slides](https://1drv.ms/p/c/836f28532732a896/IQA-B7RMDHMgS7vaSCCfwIX_AVgHE3fP19tPdbGsr0xFdBg?e=dcDRwk) | Twelve-slide overview of the forecast, valuation, and model limitations. |
 | [Presentation speaker script](CAT_vs_DE_Presentation_Speaker_Script.pdf) | Supporting narration for the presentation. |
 | [Assignment #2 master prompt and gap analysis](AI_Assignment_2_Master_Prompt_and_Gap_Analysis.md) | Instructions and requirements used to develop and check the AI-assisted analysis. |
