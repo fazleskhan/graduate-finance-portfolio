@@ -20,6 +20,6 @@ Caterpillar showed stronger overall financial health at FY2025, with higher retu
 | Artifact | What it contains |
 | --- | --- |
 | [Financial Health Mini Report](CAT_vs_DE_Financial_Health_Mini_Report.pdf) | Comparative scorecard, charts, ratio interpretation, and the overall financial health assessment. |
-| [Corporate Finance Analysis Workbook](Caterpillar_vs_Deere_Corporate_Finance_Analysis.xlsx) | Financial statements, market data, ratio calculations, operating capital and free cash flow, accounting mappings, and source notes. Start with **Ratio Comparison** for the side-by-side results. |
+| [Corporate Finance Analysis Workbook](https://1drv.ms/x/c/836f28532732a896/IQCJ1SVFDVUPRIBrZqG-TOnkAX35tbg_4LseAzMS0A_zjzE?e=JYJx1O) | Financial statements, market data, ratio calculations, operating capital and free cash flow, accounting mappings, and source notes. Start with **Ratio Comparison** for the side-by-side results. |
 | [Master prompt](Master%20Prompt%20%E2%80%94%20Caterpillar%20vs.%20Deere%20Corporate%20Finance%20Analysis.md) | Instructions for the AI-assisted analysis, including data sourcing, ratio definitions, and workbook structure. |
 | [Follow-up prompts](additional%20prompts.txt) | Instructions for validating the ratios and turning the analysis into a financial health report. |
