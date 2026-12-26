@@ -1,0 +1,5 @@
+
+using the website StockAnalysis.com validate the calculated financial ratios for CAT and DEERE. If the calculated and reported ratios differ explain the difference
+
+do an overall financial health comparison of the two firms based on this ratio work and create a mini report as a PDF. Includes as an addendum the attached "Master Prompt — Caterpillar vs. Deere Corporate Finance Analysis.md" and "additional prompts.txt"
+
