@@ -4,16 +4,17 @@
 
 This project used a simulated portfolio to test how options and futures change the risk and profit and loss (P&L) of equity positions. The team started with 600 SPY shares and used StockTrak to record trades. The Excel report ties the simulated fills to market prices and compares strategy outcomes through the December 4, 2026 trading cutoff.
 
-## Strategies analyzed
+## Strategy analysis and proposals
 
-| Strategy | What the report compares | Analysis |
-| --- | --- | --- |
-| Standalone options | A QQQ call and XLF and DIA puts, with daily P&L, return on premium, and hypothetical expiration payoffs. | [Portfolio Report](FINA.6750%20Portfolio%20Report.xlsx) · **Three Standalone Options** |
-| Protective put | IWM shares with and without a long put, including the cost of protection and the expiration loss floor. | [Portfolio Report](FINA.6750%20Portfolio%20Report.xlsx) · **Underlying + Option** |
-| Synthetic position | A long SNAP call and short SNAP put compared with a hypothetical position in 100 SNAP shares. | [Portfolio Report](FINA.6750%20Portfolio%20Report.xlsx) · **Synthetic Position** |
-| Multi-leg options | An XLK long straddle and an XLY bear put spread, with daily results and expiration payoff charts. | [Portfolio Report](FINA.6750%20Portfolio%20Report.xlsx) · **Pure Option Strategies** |
-| Futures | Standalone gold and Brent crude futures and a short E-mini S&P 500 futures hedge against part of the SPY holding. | [Portfolio Report](FINA.6750%20Portfolio%20Report.xlsx) · **Naked Futures and Futures Hedge** |
-| Dynamic hedge | A designated SPY position with and without the protective puts recorded in the simulation. | [Portfolio Report](FINA.6750%20Portfolio%20Report.xlsx) · **Dynamic Hedge** |
+| Strategy | Positions | Financial analysis | Proposed trades |
+| --- | --- | --- | --- |
+| Standalone options | QQQ call and XLF and DIA puts | [Analysis](FINA6750_Option_Market_Analysis.pdf) | [Proposal](FINA6750_Three_Option_Proposal.pdf) |
+| Protective put | IWM shares with and without a long put | [Analysis](FINA.6750_IWM_Financial_Analysis.pdf) | [Proposal](FINA.6750_IWM_Proposed_Trades.pdf) |
+| Synthetic position | Long SNAP call and short SNAP put compared with holding shares | [Analysis](FINA.6750_SNAP_Financial_Analysis.pdf) | [Proposal](FINA.6750_SNAP_Proposed_Trades.pdf) |
+| Multi-leg options | XLK long straddle and XLY bear put spread | [Analysis](FINA.6750_Market_Analysis_XLY_XLK.pdf) | [Proposal](FINA.6750_Pure_Option_Strategy.pdf) |
+| Standalone futures | Gold and Brent crude futures | [Analysis](FINA.6750_Naked_Futures_Financial_Analysis.pdf) | [Proposal](FINA.6750_Naked_Futures_Proposed_Trades.pdf) |
+| SPY futures hedge | Short E-mini S&P 500 futures hedge for a portion of the SPY position | [Analysis](FINA.6750_SPY_Futures_Financial_Analysis.pdf) | [Proposal](FINA.6750_SPY_Futures_Proposed_Trade.pdf) |
+| SPY options hedge | A designated SPY position with and without protective puts | [Analysis](FINA.6750_SPY_Financial_Analysis.pdf) | [Proposal](FINA.6750_SPY_Proposed_Trades.pdf) |
 
 ## Project artifacts
 
@@ -21,7 +22,6 @@ This project used a simulated portfolio to test how options and futures change t
 | --- | --- |
 | [FINA.6750 Portfolio Report.xlsx](FINA.6750%20Portfolio%20Report.xlsx) | Main report with portfolio P&L and performance, strategy comparisons, payoff charts, instrument prices, and the StockTrak fill register. Start with **Portfolio Performance** for the overall view. |
 | [FINA.6750 Portfolio Daily Prices.xlsx](FINA.6750%20Portfolio%20Daily%20Prices.xlsx) | Standalone price workbook with an instrument index, daily closes, editable scatter plots, source notes, and simulated fills. |
-| [FINA6750_Team_Option_Proposal.xlsx](FINA6750_Team_Option_Proposal.xlsx) | Pre-trade planning workbook for the three standalone option positions. It records the trade rationale, proposed limits, and assumptions at the time of the proposal. |
 
 ## How to read the results
 
