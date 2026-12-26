@@ -4,6 +4,10 @@
 
 The American Institute for Foreign Study (AIFS) collects most of its revenue in U.S. dollars and pays many of its expenses in foreign currencies. It sets customer prices before final enrollment is known, so it must decide how much foreign currency to hedge before it knows how much it will need. This group project uses an Excel model to compare euro hedges when both the exchange rate and enrollment can change.
 
+## My contribution
+
+I wrote the answers and built the Excel worksheets for Questions 3 and 5. Question 3 compares full hedges using forwards or options. Question 5 evaluates hedge mixes and recommends a policy based on the worst modeled FX loss.
+
 ## What the model tests
 
 - Compare unhedged costs, currency forwards, and purchased euro call options against a budget exchange rate of $1.22 per euro.
